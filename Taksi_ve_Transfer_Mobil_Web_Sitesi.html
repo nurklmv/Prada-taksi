@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>En Yakın VIP Taksi & Transfer Hizmeti | 7/24 Kesintisiz Ulaşım</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome İkonları -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandYellow: '#FFC107',
+                        brandYellowHover: '#E0A800',
+                        brandDark: '#121212',
+                        brandCardDark: '#1E1E1E',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-fast': 'pulse 1.2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'bounce-slow': 'bounce 2s infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Ekstra Animasyonlar ve Özel Stiller */
+        .call-pulse {
+            box-shadow: 0 0 0 0 rgba(255, 193, 7, 0.7);
+            animation: pulse-ring 1.5s infinite cubic-bezier(0.66, 0, 0, 1);
+        }
+        @keyframes pulse-ring {
+            to {
+                box-shadow: 0 0 0 20px rgba(255, 193, 7, 0);
+            }
+        }
+        .wp-pulse {
+            box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            animation: pulse-ring-wp 1.5s infinite cubic-bezier(0.66, 0, 0, 1);
+        }
+        @keyframes pulse-ring-wp {
+            to {
+                box-shadow: 0 0 0 20px rgba(37, 211, 102, 0);
+            }
+        }
+        /* Pürüzsüz kaydırma */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-brandDark text-gray-100 font-sans antialiased pb-24 md:pb-0">
+
+    <!-- Üst İletişim Çubuğu (Top Header Bar) -->
+    <div class="bg-black/90 border-b border-yellow-500/20 py-2 px-4 text-xs md:text-sm">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <a href="tel:02129230344" class="flex items-center text-brandYellow hover:underline font-semibold">
+                    <i class="fa-solid fa-phone mr-2 text-brandYellow"></i> 0212 923 03 44
+                </a>
+                <a href="mailto:info@enyakinkorsantaksi.com" class="hidden sm:flex items-center text-gray-400 hover:text-white">
+                    <i class="fa-solid fa-envelope mr-2 text-brandYellow"></i> info@enyakinkorsantaksi.com
+                </a>
+            </div>
+            <div class="flex items-center space-x-3 text-gray-400">
+                <a href="#" class="hover:text-brandYellow transition"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" class="hover:text-brandYellow transition"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="hover:text-brandYellow transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-brandYellow transition"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ana Header & Navigasyon -->
+    <header class="sticky top-0 z-40 bg-brandDark/95 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="flex items-center space-x-2">
+                <div class="bg-brandYellow text-brandDark p-2 rounded-lg font-black text-xl tracking-wider shadow-lg flex items-center">
+                    <i class="fa-solid fa-taxi mr-2"></i> VIP TAKSİ
+                </div>
+            </a>
+            <!-- Sağ Tıkla Ara Butonu (Masaüstü için) -->
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="https://wa.me/905300000000?text=Merhaba,%20taksi%20çağırmak%20istiyorum." target="_blank" class="bg-green-600 hover:bg-green-700 text-white px-5 py-2.5 rounded-full font-bold flex items-center transition shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-lg mr-2"></i> WhatsApp
+                </a>
+                <a href="tel:02129230344" class="bg-brandYellow hover:bg-brandYellowHover text-brandDark px-6 py-2.5 rounded-full font-extrabold flex items-center transition shadow-lg">
+                    <i class="fa-solid fa-phone text-lg mr-2"></i> HEMEN ARA
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Bölümü (Ana Görsel & Hızlı Çağrı) -->
+    <section class="relative bg-gradient-to-b from-brandDark via-brandCardDark to-brandDark py-12 px-4 overflow-hidden border-b border-gray-800">
+        <!-- Arka Plan Süsleme Efektleri -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-brandYellow/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <span class="inline-block bg-brandYellow/10 text-brandYellow text-xs md:text-sm font-semibold px-4 py-1.5 rounded-full uppercase tracking-widest border border-brandYellow/30 mb-4">
+                7/24 Hızlı & Güvenilir VIP Ulaşım
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-black text-white leading-tight mb-4">
+                Kapınıza Kadar Gelen <span class="text-brandYellow">Konforlu Ulaşım</span>
+            </h1>
+            <p class="text-gray-300 text-sm md:text-base max-w-2xl mx-auto mb-8">
+                Şehir içi veya havalimanı transferlerinizde lüks araç filomuz ve deneyimli şoförlerimizle en uygun fiyata 7/24 hizmetinizdeyiz.
+            </p>
+
+            <!-- MOBİL ODAKLI BÜYÜK TIKLA ARA VE WHATSAPP BUTONLARI -->
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 max-w-md mx-auto my-6">
+                <!-- TELEFON ÇAĞRI BUTONU -->
+                <a href="tel:02129230344" class="w-full bg-brandYellow hover:bg-brandYellowHover text-brandDark font-black text-lg py-4 px-6 rounded-2xl flex items-center justify-between shadow-2xl transition transform active:scale-95 call-pulse border-2 border-yellow-300">
+                    <div class="flex items-center">
+                        <div class="bg-brandDark text-brandYellow p-3 rounded-xl mr-4">
+                            <i class="fa-solid fa-phone-volume text-2xl animate-bounce-slow"></i>
+                        </div>
+                        <div class="text-left">
+                            <div class="text-xs uppercase font-bold text-gray-800">HEMEN TAKSİ ÇAĞIR</div>
+                            <div class="text-xl sm:text-2xl font-black tracking-wider">0212 923 03 44</div>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-chevron-right text-xl"></i>
+                </a>
+
+                <!-- WHATSAPP BUTONU -->
+                <a href="https://wa.me/905300000000?text=Merhaba,%20konumuma%20taksi%20istiyorum." target="_blank" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold text-base py-3.5 px-6 rounded-2xl flex items-center justify-center shadow-lg transition transform active:scale-95 wp-pulse">
+                    <i class="fa-brands fa-whatsapp text-2xl mr-3"></i> Konum Gönder & Taksi İste
+                </a>
+            </div>
+
+            <!-- Avantaj Rozetleri -->
+            <div class="grid grid-cols-3 gap-2 max-w-lg mx-auto mt-8 text-center border-t border-gray-800 pt-6 text-xs sm:text-sm text-gray-400">
+                <div>
+                    <i class="fa-solid fa-clock text-brandYellow text-base mb-1 block"></i>
+                    <span>Ortalama 10 Dk.</span>
+                </div>
+                <div>
+                    <i class="fa-solid fa-shield-halved text-brandYellow text-base mb-1 block"></i>
+                    <span>Sabit Fiyat Garantisi</span>
+                </div>
+                <div>
+                    <i class="fa-solid fa-car text-brandYellow text-base mb-1 block"></i>
+                    <span>Lüks VIP Araçlar</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hizmetlerimiz -->
+    <section class="py-12 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-10">
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-white mb-2">Hizmetlerimiz</h2>
+            <div class="w-16 h-1 bg-brandYellow mx-auto rounded-full"></div>
+            <p class="text-gray-400 text-sm mt-3">İhtiyacınıza özel VIP ulaşım çözümleri sunuyoruz.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Hizmet 1 -->
+            <div class="bg-brandCardDark p-6 rounded-2xl border border-gray-800 hover:border-brandYellow/50 transition">
+                <div class="w-14 h-14 bg-brandYellow/10 text-brandYellow rounded-xl flex items-center justify-center text-2xl mb-4">
+                    <i class="fa-solid fa-city"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2">Şehir İçi Transfer</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    Şehir içindeki tüm ulaşım ihtiyaçlarınızda 7/24 hızlı, güvenli ve konforlu seyahat imkanı.
+                </p>
+                <a href="tel:02129230344" class="text-brandYellow font-semibold text-sm hover:underline inline-flex items-center">
+                    Taksi Çağır <i class="fa-solid fa-arrow-right ml-1"></i>
+                </a>
+            </div>
+
+            <!-- Hizmet 2 -->
+            <div class="bg-brandCardDark p-6 rounded-2xl border border-gray-800 hover:border-brandYellow/50 transition">
+                <div class="w-14 h-14 bg-brandYellow/10 text-brandYellow rounded-xl flex items-center justify-center text-2xl mb-4">
+                    <i class="fa-solid fa-plane-departure"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2">Havalimanı Transferi</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    Uçağınızı kaçırma stresi yaşamadan, zamanında ve sabit fiyat garantisiyle havalimanı ulaşımı.
+                </p>
+                <a href="tel:02129230344" class="text-brandYellow font-semibold text-sm hover:underline inline-flex items-center">
+                    Rezervasyon Yap <i class="fa-solid fa-arrow-right ml-1"></i>
+                </a>
+            </div>
+
+            <!-- Hizmet 3 -->
+            <div class="bg-brandCardDark p-6 rounded-2xl border border-gray-800 hover:border-brandYellow/50 transition">
+                <div class="w-14 h-14 bg-brandYellow/10 text-brandYellow rounded-xl flex items-center justify-center text-2xl mb-4">
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2">VIP & Özel Şoför</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    İş toplantıları, özel günler ve şehirler arası yolculuklarınız için lüks geniş araç seçenekleri.
+                </p>
+                <a href="tel:02129230344" class="text-brandYellow font-semibold text-sm hover:underline inline-flex items-center">
+                    Bilgi Al <i class="fa-solid fa-arrow-right ml-1"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neden Biz? -->
+    <section class="bg-brandCardDark/50 py-12 px-4 border-y border-gray-800">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-white mb-2">Neden Bizi Tercih Etmelisiniz?</h2>
+                <div class="w-16 h-1 bg-brandYellow mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-brandDark p-5 rounded-xl border border-gray-800 text-center">
+                    <i class="fa-solid fa-hand-holding-dollar text-3xl text-brandYellow mb-3"></i>
+                    <h4 class="font-bold text-white mb-1">Ekonomik Fiyat</h4>
+                    <p class="text-xs text-gray-400">Sürpriz ücretler yok, yolculuk öncesi net fiyat garantisi.</p>
+                </div>
+                <div class="bg-brandDark p-5 rounded-xl border border-gray-800 text-center">
+                    <i class="fa-solid fa-user-shield text-3xl text-brandYellow mb-3"></i>
+                    <h4 class="font-bold text-white mb-1">Güvenli Sürüş</h4>
+                    <p class="text-xs text-gray-400">Deneyimli ve saygılı şoför kadrosuyla emniyetli seyahat.</p>
+                </div>
+                <div class="bg-brandDark p-5 rounded-xl border border-gray-800 text-center">
+                    <i class="fa-solid fa-spray-can-sparkles text-3xl text-brandYellow mb-3"></i>
+                    <h4 class="font-bold text-white mb-1">Hijyenik Araçlar</h4>
+                    <p class="text-xs text-gray-400">Her yolculuk öncesi temizlenen klimalı modern araçlar.</p>
+                </div>
+                <div class="bg-brandDark p-5 rounded-xl border border-gray-800 text-center">
+                    <i class="fa-solid fa-headset text-3xl text-brandYellow mb-3"></i>
+                    <h4 class="font-bold text-white mb-1">7/24 Destek</h4>
+                    <p class="text-xs text-gray-400">Günün her saati tek tıkla arayıp araç talep edebilirsiniz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Müşteri Yorumları -->
+    <section class="py-12 px-4 max-w-4xl mx-auto">
+        <div class="text-center mb-8">
+            <h2 class="text-2xl font-extrabold text-white mb-2">Müşteri Yorumları</h2>
+            <div class="w-12 h-1 bg-brandYellow mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-brandCardDark p-5 rounded-xl border border-gray-800">
+                <div class="flex text-brandYellow text-xs mb-2">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-gray-300 text-xs italic mb-3">"Gece yarısı havalimanı transferi için aradım, 10 dakika içinde kapıımdaydılar. Araç son derece temiz ve konforluydu."</p>
+                <div class="text-xs font-bold text-white">— Ahmet Y.</div>
+            </div>
+            <div class="bg-brandCardDark p-5 rounded-xl border border-gray-800">
+                <div class="flex text-brandYellow text-xs mb-2">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-gray-300 text-xs italic mb-3">"Şehir içi yoğun saatlerde bile hızlıca araç yönlendirdiler. Şoför arkadaş çok kibardı, teşekkür ederim."</p>
+                <div class="text-xs font-bold text-white">— Selin K.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-gray-400 border-t border-gray-800 py-8 px-4 text-center text-xs">
+        <div class="max-w-4xl mx-auto space-y-4">
+            <div class="font-bold text-lg text-white">EN YAKIN VIP TAKSİ & TRANSFER</div>
+            <p class="max-w-md mx-auto text-gray-500">
+                7 gün 24 saat kesintisiz taksi ve transfer hizmeti. Bize dilediğiniz zaman telefon veya WhatsApp üzerinden ulaşabilirsiniz.
+            </p>
+            <div class="text-gray-600">
+                © 2026 Tüm Hakları Saklıdır.
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBİL İÇİN SABİT ALT BARI (STICKY BOTTOM CALL BAR) -->
+    <!-- Sadece Mobil Ekranlarda Görünür -->
+    <div class="fixed bottom-0 left-0 right-0 z-50 bg-brandDark/95 border-t border-yellow-500/30 p-2 md:hidden backdrop-blur-lg">
+        <div class="grid grid-cols-2 gap-2">
+            <!-- WhatsApp Alt Butonu -->
+            <a href="https://wa.me/905300000000?text=Merhaba,%20taksi%20istiyorum." target="_blank" class="bg-green-600 active:bg-green-700 text-white py-3 rounded-xl font-bold flex items-center justify-center shadow-md">
+                <i class="fa-brands fa-whatsapp text-xl mr-2"></i> WhatsApp
+            </a>
+            <!-- Tıkla Ara Alt Butonu -->
+            <a href="tel:02129230344" class="bg-brandYellow active:bg-brandYellowHover text-brandDark py-3 rounded-xl font-extrabold flex items-center justify-center shadow-lg call-pulse">
+                <i class="fa-solid fa-phone-volume mr-2"></i> TIKLA ARA
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
